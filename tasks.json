@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9b8e7746-4f3a-483f-ad81-609a664f1261",
+    "title": "Study Python",
+    "description": "Complete Python exercises and review functions.",
+    "category": "Study",
+    "priority": "High",
+    "due_date": "2026-12-20",
+    "status": "Completed",
+    "created_at": "2026-12-19"
+  },
+  {
+    "id": "c83c0dae-dffc-42f7-927c-174bc3543437",
+    "title": "Go for a walk",
+    "description": "Take a 30-minute walk and get some fresh air.",
+    "category": "Health",
+    "priority": "Medium",
+    "due_date": "2026-12-19",
+    "status": "Completed",
+    "created_at": "2026-12-19"
+  },
+  {
+    "id": "ee10db51-d089-4eb1-b0d0-3d51018c3d70",
+    "title": "Buy groceries",
+    "description": "Pick up fruit, milk, and vegetables.",
+    "category": "Shopping",
+    "priority": "Low",
+    "due_date": "2026-12-22",
+    "status": "Completed",
+    "created_at": "2026-12-18"
+  },
+  {
+    "id": "c9f121b2-aa12-4775-bb41-22476f8a8bf6",
+    "title": "study python",
+    "description": "",
+    "category": "Work",
+    "priority": "Medium",
+    "due_date": "2026-12-19",
+    "status": "Completed",
+    "created_at": "2026-12-19"
+  },
+  {
+    "id": "db4d3cee-0f0f-4ccc-8aa1-f6094935271a",
+    "title": "python",
+    "description": "python 1 h",
+    "category": "Work",
+    "priority": "Medium",
+    "due_date": "2026-12-19",
+    "status": "Completed",
+    "created_at": "2026-12-19"
+  }
+]
